@@ -57,10 +57,7 @@ Pinokio 1-click installs:
 - 🗣️ [ArgMap](https://github.com/C0m3b4ck/ArgMap) - an FLTK app for mapping Oxford-style debate arguments, counterarguments and their weights
 - 🏪 [QMark](https://github.com/C0m3b4ck/QMark) - a cross-platform point-of-sale system for school shops, built on the ShelfSight architecture
 - 📚 [Regal](https://github.com/C0m3b4ck/Regal) - a lightweight, local library program for legacy systems, successor to ShelfSight (in development)
-
-### C [![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)](https://en.wikipedia.org/wiki/C_(programming_language))[![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)](https://www.linux.org/)[![Windows+legacy](https://img.shields.io/badge/Windows+legacy-0078D4?style=flat&logo=windows&logoColor=white)](https://learn.microsoft.com/en-us/windows/win32/)
-
-- 🚗 [CarCalc](https://github.com/C0m3b4ck/CarCalc) - a C/FLTK car calculator for fuel consumption, CO₂ emissions and trip costs, backed by a local SQLite database
+- 🚗 [CarCalc](https://github.com/C0m3b4ck/CarCalc) - a C++/FLTK car calculator for fuel consumption, CO₂ emissions and trip costs, backed by a local SQLite database
 
 ### Visual Basic 6 [![VB6](https://img.shields.io/badge/Visual_Basic_6-5C2D91?style=flat)](https://learn.microsoft.com/en-us/previous-versions/visualstudio/visual-basic-6/aa240822(v=vs.60))[![Windows+legacy](https://img.shields.io/badge/Windows+legacy-0078D4?style=flat&logo=windows&logoColor=white)](https://learn.microsoft.com/en-us/previous-versions/)
 
@@ -97,10 +94,6 @@ Pinokio 1-click installs:
 - 🧼 [BookBleach](https://github.com/C0m3b4ck/BookBleach) - sanitizes PDF, ePub and DJVU ebooks by stripping scripts and exploits, with optional DRM watermark removal
 - 🐢 [LOGIA Tutorial](https://github.com/C0m3b4ck/LOGIA_Tutorial) - programs from the author's Python programming tutorials on YouTube
 
-### Shell [![Shell](https://img.shields.io/badge/Shell-89E051?style=flat&logo=gnu-bash&logoColor=black)](https://en.wikipedia.org/wiki/Bash_(Unix_shell))[![ESP32](https://img.shields.io/badge/ESP32-E16C5D?style=flat)](https://www.espressif.com/en/products/socs/esp32)
-
-- ⚙️ [NuttX Windows Development to Go ESP32](https://github.com/C0m3b4ck/NuttX-Windows-Development-to-Go-ESP32) - a portable NuttX/ESP32-S3 development environment for Windows that runs from a USB drive, with QEMU emulation
-
 ## Libraries & SDKs [![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white)](https://en.wikipedia.org/wiki/C%2B%2B)[![Windows+legacy](https://img.shields.io/badge/Windows+legacy-0078D4?style=flat&logo=windows&logoColor=white)](https://learn.microsoft.com/en-us/windows/win32/)[![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)](https://www.linux.org/)
 
 - 📦 [FLTK 1.3.11 Pre-Built](https://github.com/C0m3b4ck/FLTK-1.3.11_Pre-Built) - precompiled FLTK for Windows XP+, Linux x86/x64
@@ -128,3 +121,4 @@ These projects are no longer maintained but remain available.
 - 🖩 ~~[Numworm](https://github.com/C0m3b4ck/Numworm)~~ - a calculator in VB6
 - 👁️ ~~[VBLearn](https://github.com/C0m3b4ck/VBLearn)~~ - a program to learn Visual Basic
 - 🏧 ~~[MartATM](https://github.com/C0m3b4ck/MartATM)~~ - a legacy-compatible ATM project in Visual Basic
+- ⚙️ ~~[NuttX Windows Development to Go ESP32](https://github.com/C0m3b4ck/NuttX-Windows-Development-to-Go-ESP32)~~ - a portable NuttX/ESP32-S3 development environment for Windows that runs from a USB drive, with QEMU emulation

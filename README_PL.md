@@ -54,6 +54,13 @@ Instalacja jednym kliknięciem przez Pinokio:
 - 🛡️ [SentinelXP](https://github.com/C0m3b4ck/SentinelXP) - antywirus w C++, z priorytetem dla Windows XP
 - 🔪 [MartSkinchanger](https://github.com/C0m3b4ck/MartSkinChanger) - skinchanger noży do Counter-Strike 1.6
 - 📺 [Decoder Malfunction Simulator](https://github.com/C0m3b4ck/Decoder-Malfunction-Simulator) - symulator GUI różnych funkcji dekodera, usterek i napraw
+- 🗣️ [ArgMap](https://github.com/C0m3b4ck/ArgMap) - aplikacja FLTK do mapowania argumentów, kontrargumentów i ich wag w debacie oksfordzkiej
+- 🏪 [QMark](https://github.com/C0m3b4ck/QMark) - wieloplatformowy system sprzedaży (PoS) dla sklepów szkolnych, oparty na architekturze ShelfSight
+- 📚 [Regal](https://github.com/C0m3b4ck/Regal) - lekki, lokalny program do zarządzania biblioteką na starszych systemach, następca ShelfSight (w opracowaniu)
+
+### C [![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)](https://en.wikipedia.org/wiki/C_(programming_language))[![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)](https://www.linux.org/)[![Windows+legacy](https://img.shields.io/badge/Windows+legacy-0078D4?style=flat&logo=windows&logoColor=white)](https://learn.microsoft.com/en-us/windows/win32/)
+
+- 🚗 [CarCalc](https://github.com/C0m3b4ck/CarCalc) - kalkulator samochodowy w C/FLTK do zużycia paliwa, emisji CO₂ i kosztów podróży, z lokalną bazą danych SQLite
 
 ### Visual Basic 6 [![VB6](https://img.shields.io/badge/Visual_Basic_6-5C2D91?style=flat)](https://learn.microsoft.com/en-us/previous-versions/visualstudio/visual-basic-6/aa240822(v=vs.60))[![Windows+legacy](https://img.shields.io/badge/Windows+legacy-0078D4?style=flat&logo=windows&logoColor=white)](https://learn.microsoft.com/en-us/previous-versions/)
 
@@ -67,6 +74,10 @@ Instalacja jednym kliknięciem przez Pinokio:
 
 - 🎵 [MP3 Player Linux](https://github.com/C0m3b4ck/MP3-Player-Linux/) - odtwarzacz MP3 w C++ dla Linuksa
 - ♟️ [PickleBot](https://github.com/C0m3b4ck/PickleBot) - bot szachowy CLI w C++, używający różnych algorytmów i ocen pozycji, bez ciężkich modeli ML
+
+### C [![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)](https://en.wikipedia.org/wiki/C_(programming_language))
+
+- 📖 [learning_c](https://github.com/C0m3b4ck/learning_c) - kod pisany podczas nauki C
 
 ### Python [![Python](https://img.shields.io/badge/Python-3670A0?style=flat&logo=python&logoColor=ffdd54)](https://www.python.org/)
 
@@ -82,6 +93,13 @@ Instalacja jednym kliknięciem przez Pinokio:
 - 🤓 [Python Autocorrect](https://github.com/C0m3b4ck/PythonAutocorrect) - prosty autocorrect w Pythonie
 - 🗃️ [Mass Media Downloader](https://github.com/C0m3b4ck/Mass-Media-Downloader) - zestaw skryptów do masowego pobierania mediów, obecnie obsługuje Internet Archive
 - 🐶 [Woofie Postman Magnet Fetcher](https://github.com/C0m3b4ck/Woofie-Postman-Magnet-Fetcher) - CLI Postman do pobierania linków magnetycznych z integracją i2psnark
+- 🧮 [MathProblemSolver](https://github.com/C0m3b4ck/MathProblemSolver) - rozwiązuje zadania matematyczne ze zdjęć przez OCR, z rozwiązaniami krok po kroku i eksportem do PDF w stylu odręcznego pisma
+- 🧼 [BookBleach](https://github.com/C0m3b4ck/BookBleach) - oczyszcza e-booki PDF, ePub i DJVU ze skryptów i exploitów, opcjonalnie usuwa znaki wodne DRM
+- 🐢 [LOGIA Tutorial](https://github.com/C0m3b4ck/LOGIA_Tutorial) - programy z tutoriali programowania w Pythonie na YouTube autora
+
+### Shell [![Shell](https://img.shields.io/badge/Shell-89E051?style=flat&logo=gnu-bash&logoColor=black)](https://en.wikipedia.org/wiki/Bash_(Unix_shell))[![ESP32](https://img.shields.io/badge/ESP32-E16C5D?style=flat)](https://www.espressif.com/en/products/socs/esp32)
+
+- ⚙️ [NuttX Windows Development to Go ESP32](https://github.com/C0m3b4ck/NuttX-Windows-Development-to-Go-ESP32) - przenośne środowisko programistyczne NuttX/ESP32-S3 dla Windows uruchamiane z pendrive'a, z emulacją QEMU
 
 ## Biblioteki i SDK [![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white)](https://en.wikipedia.org/wiki/C%2B%2B)[![Windows+legacy](https://img.shields.io/badge/Windows+legacy-0078D4?style=flat&logo=windows&logoColor=white)](https://learn.microsoft.com/en-us/windows/win32/)[![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)](https://www.linux.org/)
 

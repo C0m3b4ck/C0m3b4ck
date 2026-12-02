@@ -1,5 +1,7 @@
 # C0m3b4ck
 
+[![SourceForge](https://img.shields.io/badge/SourceForge-C0m3b4ck-F47C20?style=for-the-badge&logo=sourceforge&logoColor=white)](https://sourceforge.net/u/c0m3b4ck/profile/) [![YouTube](https://img.shields.io/badge/YouTube-OptoDupler-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@OptoDupler) <a href="https://pinokio.co/u/c0m3b4ck"><img src="https://pinokio.co/badge.svg" height="28" alt="Install with Pinokio"></a>
+
 Aplikacje desktopowe, narzędzia AI/ML i projekty elektroniczne do codziennego użytku.
 
 [🇬🇧 Read in English](https://github.com/C0m3b4ck/C0m3b4ck/blob/main/README.md)
